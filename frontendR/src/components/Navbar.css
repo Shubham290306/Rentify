@@ -1,0 +1,341 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--transition), border-color var(--transition);
+}
+
+.navbar-container {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.navbar-brand {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text-primary);
+  font-size: 1.35rem;
+  font-weight: 750;
+  letter-spacing: -0.045em;
+}
+
+.navbar-brand:hover {
+  color: var(--text-primary);
+}
+
+.navbar-brand .badge {
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+}
+
+.brand-icon {
+  width: 30px;
+  height: 30px;
+  fill: var(--blue);
+}
+
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.nav-link {
+  position: relative;
+  padding: 0.6rem 0.72rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--blue);
+}
+
+.nav-link.active::after {
+  position: absolute;
+  right: 0.72rem;
+  bottom: 0.18rem;
+  left: 0.72rem;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--blue);
+  content: '';
+}
+
+.nav-auth {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-left: 0.35rem;
+}
+
+.nav-auth .btn {
+  min-height: 40px;
+  padding-inline: 1rem;
+}
+
+.nav-logout {
+  min-height: 40px;
+  padding-inline: 1rem;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.25rem 0.65rem 0.25rem 0.3rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+}
+
+.user-menu {
+  position: relative;
+}
+
+.user-menu-trigger {
+  color: inherit;
+  background: var(--bg-secondary);
+  cursor: pointer;
+  font: inherit;
+}
+
+.user-menu-trigger:hover,
+.user-menu-trigger:focus-visible {
+  border-color: var(--blue);
+}
+
+.user-menu-icon {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  place-items: center;
+  margin-left: 0.1rem;
+  color: var(--text-secondary);
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.user-menu-dropdown {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  z-index: 110;
+  display: grid;
+  min-width: 180px;
+  padding: 0.4rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+}
+
+.user-menu-dropdown a {
+  padding: 0.65rem 0.75rem;
+  border-radius: 8px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.user-menu-dropdown a:hover,
+.user-menu-dropdown a.active {
+  color: var(--blue);
+  background: var(--bg-primary);
+}
+
+.user-avatar {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: var(--blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.user-name {
+  max-width: 120px;
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.theme-toggle {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  margin-left: 0.4rem;
+  padding: 0;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: color var(--transition), background-color var(--transition), border-color var(--transition);
+}
+
+.wishlist-nav-toggle {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  padding: 0;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  font-size: 16px;
+  line-height: 1;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.wishlist-nav-toggle:hover,
+.wishlist-nav-toggle.active {
+  border-color: var(--blue);
+  background: var(--bg-secondary);
+}
+
+.theme-toggle:hover {
+  color: var(--blue);
+  border-color: var(--blue);
+}
+
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.nav-toggle {
+  display: none;
+  color: var(--text-primary);
+  background: transparent;
+  border: 0;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .navbar-container {
+    gap: 1rem;
+  }
+
+  .navbar-nav {
+    gap: 0.1rem;
+  }
+
+  .nav-link {
+    padding-inline: 0.5rem;
+  }
+
+  .nav-link.active::after {
+    right: 0.5rem;
+    left: 0.5rem;
+  }
+
+  .nav-auth {
+    gap: 0.45rem;
+  }
+}
+
+@media (max-width: 1050px) {
+  .navbar-container {
+    min-height: 66px;
+  }
+
+  .nav-toggle {
+    display: block;
+    margin-left: auto;
+  }
+
+  .navbar-nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: 0.8rem 20px 1.1rem;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-md);
+  }
+
+  .navbar-nav.open {
+    display: flex;
+  }
+
+  .nav-link {
+    padding: 0.72rem 0.5rem;
+  }
+
+  .nav-link.active::after {
+    right: auto;
+    bottom: 0.4rem;
+    left: 0.5rem;
+    width: 30px;
+  }
+
+  .nav-auth {
+    align-items: stretch;
+    flex-direction: column;
+    margin: 0.3rem 0 0;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .user-profile {
+    justify-content: flex-start;
+  }
+
+  .user-menu-dropdown {
+    position: static;
+    margin-top: 0.35rem;
+    box-shadow: none;
+  }
+
+  .nav-auth .btn {
+    width: 100%;
+  }
+
+  .nav-logout {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .theme-toggle {
+    margin: 0.5rem 0 0;
+  }
+
+  .wishlist-nav-toggle {
+    margin-top: 0.5rem;
+  }
+}

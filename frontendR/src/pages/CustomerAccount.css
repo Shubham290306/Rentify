@@ -1,0 +1,134 @@
+.customer-account-page {
+  min-height: 65vh;
+}
+
+.account-grid {
+  display: grid;
+  grid-template-columns: minmax(270px, 0.8fr) minmax(0, 1.4fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.account-panel,
+.profile-edit-panel {
+  padding: clamp(1.1rem, 3vw, 1.7rem);
+}
+
+.account-panel .section-heading {
+  margin-bottom: 1.25rem;
+}
+
+.account-panel .section-heading h2 {
+  margin-bottom: 0.35rem;
+}
+
+.document-status-card {
+  display: grid;
+  justify-items: start;
+  gap: 0.7rem;
+  padding: 1rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  background: var(--surface-muted, rgba(127, 127, 127, 0.06));
+}
+
+.document-status-card p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.document-management-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.document-upload-preview {
+  display: block;
+  width: min(100%, 220px);
+  max-height: 130px;
+  object-fit: cover;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+}
+
+.document-file-name {
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  overflow-wrap: anywhere;
+}
+
+.account-full-width {
+  grid-column: 1 / -1;
+}
+
+.account-inline-link {
+  margin-top: 1rem;
+}
+
+.profile-edit-panel {
+  max-width: 760px;
+}
+
+.account-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  flex-basis: 100%;
+  grid-column: 1 / -1;
+}
+
+.account-shortcuts a {
+  color: var(--blue);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.booking-review-reason {
+  color: #b91c1c !important;
+}
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 1.2rem;
+}
+
+.wishlist-card {
+  overflow: hidden;
+}
+
+.wishlist-card > img {
+  display: block;
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+  background: var(--surface-muted, #222);
+}
+
+.wishlist-card-body {
+  padding: 1.1rem;
+}
+
+.wishlist-card-body h2 {
+  margin: 0.35rem 0;
+}
+
+.wishlist-card-body p {
+  color: var(--text-secondary);
+  margin: 0.4rem 0 0.8rem;
+}
+
+.wishlist-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 760px) {
+  .account-grid {
+    grid-template-columns: 1fr;
+  }
+}

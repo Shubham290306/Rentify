@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+src/main/resources/application-local.properties
+target/
+.settings/
+.classpath
+.project
+.factorypath
+.postman/
+uploads/
+.vscode/
+.idea/

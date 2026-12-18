@@ -1,0 +1,27 @@
+.razorpay-launch-backdrop {
+  position: fixed;
+  z-index: 1200;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(15, 23, 42, 0.62);
+}
+
+.razorpay-launch {
+  width: min(100%, 400px);
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.razorpay-launch h2 {
+  margin-top: 0;
+}
+
+.razorpay-launch p {
+  color: var(--text-secondary);
+}
+
+.razorpay-launch .btn {
+  margin-top: 0.6rem;
+}

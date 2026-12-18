@@ -1,0 +1,12 @@
+spring.datasource.username=root
+spring.datasource.password=your-local-db-password
+
+spring.mail.username=your-gmail-address
+spring.mail.password=your-gmail-app-password
+
+rentify.jwt.secret=replace-with-a-random-secret-of-at-least-32-bytes
+
+razorpay.key-id=rzp_test_replace_me
+razorpay.key-secret=replace_me
+
+rentify.admin.password=replace-with-a-strong-admin-password

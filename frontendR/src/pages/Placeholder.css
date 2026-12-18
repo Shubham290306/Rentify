@@ -1,0 +1,62 @@
+.page-container {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  padding: 4rem 0 5rem;
+}
+
+.placeholder-layout {
+  display: flex;
+  justify-content: center;
+}
+
+.placeholder-card {
+  width: 100%;
+  max-width: 680px;
+  padding: 3.25rem 3rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+}
+
+.section-kicker {
+  color: var(--blue);
+  font-size: 0.74rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+}
+
+.placeholder-title {
+  margin-top: 0.8rem;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+}
+
+.placeholder-text {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.35rem 0.7rem;
+  color: #0f172a;
+  background: var(--yellow);
+  border-radius: 4px;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.placeholder-subtext {
+  max-width: 560px;
+  margin: 1.15rem 0 0;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 520px) {
+  .page-container {
+    padding: 2.5rem 0;
+  }
+
+  .placeholder-card {
+    padding: 2.1rem 1.4rem;
+  }
+}
